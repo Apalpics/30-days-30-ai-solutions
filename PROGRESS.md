@@ -1,8 +1,8 @@
-# Progress log
+# Challenge log
 
-One project is built per day, in order. Each run reads this file, builds the next project, and adds a line here.
+My daily log for the 30-day challenge. One line per day.
 
 Last completed: 0
 
-| # | Folder | Date (KL time) | Notes |
+| Day | Folder | Date | What I built |
 |---|---|---|---|
