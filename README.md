@@ -1,4 +1,4 @@
-# 30 Days, 30 Projects
+# 30 Days, 30 AI Solutions
 
 I'm an IT student, and I'm challenging myself to build 30 high-quality projects in 30 days, one every day. I picked all 30 ideas around what I want to get better at: data, machine learning and practical AI tools. Each day I plan the project, try it out, review it and push it here.
 
