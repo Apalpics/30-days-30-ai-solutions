@@ -1,0 +1,82 @@
+{
+  "_about": "A small starter phrasebook used in demo mode, when no API key is set.",
+  "phrases": [
+    {
+      "so": "Subax wanaagsan",
+      "en": "Good morning",
+      "explain": "'Subax' means morning and 'wanaagsan' means good. In Somali the adjective comes after the noun."
+    },
+    {
+      "so": "Galab wanaagsan",
+      "en": "Good afternoon",
+      "explain": "'Galab' is the afternoon, from about midday to sunset."
+    },
+    {
+      "so": "Habeen wanaagsan",
+      "en": "Good night",
+      "explain": "'Habeen' means night."
+    },
+    {
+      "so": "Iska warran",
+      "en": "How are you doing?",
+      "explain": "A casual greeting, literally close to 'give news of yourself'."
+    },
+    {
+      "so": "Sidee tahay",
+      "en": "How are you?",
+      "explain": "'Sidee' means how. 'Tahay' is 'you are'."
+    },
+    {
+      "so": "Waan fiicanahay",
+      "en": "I am fine",
+      "explain": "'Waan' marks the sentence and the subject 'I'; 'fiicanahay' means 'am well'."
+    },
+    {
+      "so": "Mahadsanid",
+      "en": "Thank you",
+      "explain": "The most common way to say thank you."
+    },
+    {
+      "so": "Fadlan",
+      "en": "Please"
+    },
+    {
+      "so": "Haa",
+      "en": "Yes"
+    },
+    {
+      "so": "Maya",
+      "en": "No"
+    },
+    {
+      "so": "Soo dhawoow",
+      "en": "Welcome",
+      "explain": "Said to one person. To a group: 'Soo dhawaada'."
+    },
+    {
+      "so": "Nabad gelyo",
+      "en": "Goodbye",
+      "explain": "Literally 'go in peace'."
+    },
+    {
+      "so": "Magacaa",
+      "en": "What is your name?",
+      "explain": "Short form of 'Magacaa waa maxay?'"
+    },
+    {
+      "so": "Waxaan ahay arday",
+      "en": "I am a student",
+      "explain": "'Waxaan' is a focus marker with 'I'. 'Ahay' means 'am'. 'Arday' is student."
+    },
+    {
+      "so": "Biyo i sii",
+      "en": "Give me water",
+      "explain": "Word order is object first: 'water me give'."
+    },
+    {
+      "so": "Maanta waa maalin wanaagsan",
+      "en": "Today is a good day",
+      "explain": "'Waa' links the subject and the description, like 'is'."
+    }
+  ]
+}

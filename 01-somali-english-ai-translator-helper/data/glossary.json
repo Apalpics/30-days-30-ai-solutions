@@ -1,0 +1,30 @@
+{
+  "_about": "Key terms that must stay consistent in every translation. Somali on the left, English on the right.",
+  "terms": [
+    {"so": "arday", "en": "student", "note": "Plural: ardayda (the students)."},
+    {"so": "macallin", "en": "teacher"},
+    {"so": "jaamacad", "en": "university"},
+    {"so": "dugsi", "en": "school"},
+    {"so": "buug", "en": "book"},
+    {"so": "barasho", "en": "learning"},
+    {"so": "shaqo", "en": "work", "note": "Also used for 'job'."},
+    {"so": "lacag", "en": "money"},
+    {"so": "caafimaad", "en": "health"},
+    {"so": "magaalo", "en": "city"},
+    {"so": "waddan", "en": "country"},
+    {"so": "guri", "en": "house", "note": "Also used for 'home'."},
+    {"so": "biyo", "en": "water"},
+    {"so": "cunto", "en": "food"},
+    {"so": "saaxiib", "en": "friend"},
+    {"so": "hooyo", "en": "mother"},
+    {"so": "aabe", "en": "father"},
+    {"so": "walaal", "en": "sibling", "note": "Used for brother or sister, and warmly for any fellow person."},
+    {"so": "maanta", "en": "today"},
+    {"so": "berri", "en": "tomorrow"},
+    {"so": "shalay", "en": "yesterday"},
+    {"so": "waqti", "en": "time"},
+    {"so": "kombiyuutar", "en": "computer"},
+    {"so": "teknoolajiyad", "en": "technology"},
+    {"so": "af soomaali", "en": "Somali language"}
+  ]
+}

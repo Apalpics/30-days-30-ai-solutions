@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Somali-English Translator Helper</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">SO</span>
+      <div>
+        <h1>Somali-English Translator Helper</h1>
+        <p>Translate, understand why, and keep key words consistent</p>
+      </div>
+    </div>
+    <span id="mode" class="badge">…</span>
+  </header>
+
+  <main class="layout">
+    <section class="card translator">
+      <div class="dir">
+        <span id="src-label">Somali</span>
+        <button id="swap" type="button" title="Swap languages" aria-label="Swap languages">⇄</button>
+        <span id="tgt-label">English</span>
+      </div>
+
+      <form id="form">
+        <label for="text" class="sr-only">Text to translate</label>
+        <textarea id="text" rows="4" placeholder="Qor jumlad… (type a sentence)" maxlength="2000"></textarea>
+        <div class="row">
+          <span id="count" class="muted">0 / 2000</span>
+          <button id="go" type="submit" class="primary">Translate</button>
+        </div>
+      </form>
+
+      <div id="result" class="result" hidden>
+        <p class="label">Translation</p>
+        <p id="translation" class="translation"></p>
+        <p class="label">Why it is said this way</p>
+        <p id="explanation" class="explanation"></p>
+        <div id="terms-wrap" hidden>
+          <p class="label">Glossary terms used</p>
+          <ul id="terms" class="chips"></ul>
+        </div>
+      </div>
+      <p id="error" class="error" hidden></p>
+    </section>
+
+    <aside class="side">
+      <section class="card">
+        <h2>Try a phrase</h2>
+        <ul id="phrases" class="list"></ul>
+      </section>
+      <section class="card">
+        <h2>Glossary <span id="gcount" class="muted"></span></h2>
+        <input id="filter" type="search" placeholder="Filter terms" aria-label="Filter glossary">
+        <table class="glossary">
+          <thead><tr><th>Somali</th><th>English</th></tr></thead>
+          <tbody id="glossary"></tbody>
+        </table>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="foot">Day 1 of my 30-day project challenge</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

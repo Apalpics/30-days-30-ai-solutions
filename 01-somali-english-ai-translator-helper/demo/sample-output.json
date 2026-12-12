@@ -1,0 +1,45 @@
+[
+  {
+    "translation": "I am a student",
+    "explanation": "'Waxaan' is a focus marker with 'I'. 'Ahay' means 'am'. 'Arday' is student.",
+    "direction": "so-en",
+    "mode": "phrasebook",
+    "glossary": [
+      {
+        "source": "arday",
+        "target": "student",
+        "note": "Plural: ardayda (the students)."
+      }
+    ]
+  },
+  {
+    "translation": "macallin = teacher, jaamacad = university, arday = student",
+    "explanation": "Demo mode: this sentence is not in the phrasebook, so here are the glossary words it contains. Add an API key for full sentence translation.",
+    "direction": "so-en",
+    "mode": "glossary",
+    "glossary": [
+      {
+        "source": "macallin",
+        "target": "teacher",
+        "note": null
+      },
+      {
+        "source": "jaamacad",
+        "target": "university",
+        "note": null
+      },
+      {
+        "source": "arday",
+        "target": "student",
+        "note": "Plural: ardayda (the students)."
+      }
+    ]
+  },
+  {
+    "translation": "Mahadsanid",
+    "explanation": "The most common way to say thank you.",
+    "direction": "en-so",
+    "mode": "phrasebook",
+    "glossary": []
+  }
+]
