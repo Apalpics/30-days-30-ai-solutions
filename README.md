@@ -1,6 +1,6 @@
 # 30 Days, 30 AI Projects
 
-This is my 30-day challenge: one AI or data project every day. I picked all 30 ideas around what I want to get better at: data, machine learning and practical AI tools. I plan, review and approve each one before it goes up.
+I'm an IT student, and this is my 30-day challenge: build and ship one AI or data project every day. I picked all 30 ideas around what I want to get better at: data, machine learning and practical AI tools. Each day I plan the project, try it out, review it and push it here.
 
 Every project is small but complete: working code, tests, a README with setup steps, and a demo you can run.
 
