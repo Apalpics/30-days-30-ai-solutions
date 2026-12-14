@@ -1,0 +1,75 @@
+$ python -m finder.cli --demo "How much does the data science degree in Penang cost?"
+Q: How much does the data science degree in Penang cost?
+Mode: demo
+
+Bachelor of Data Science (Hons) at Universiti Pelangi Utara (George Town, Penang):
+  Tuition for international students is about RM 26,500 per year. [1]
+
+Sources:
+  [1] Bachelor of Data Science (Hons), Universiti Pelangi Utara (Fees)  (score 1.00)
+  [2] Bachelor of Data Science (Hons), Universiti Pelangi Utara (Careers)  (score 0.74)
+  [3] Bachelor of Data Science (Hons), Universiti Pelangi Utara (English requirement)
+  (score 0.74)
+  [4] Bachelor of Data Science (Hons), Universiti Pelangi Utara (Entry requirements)
+  (score 0.74)
+
+$ python -m finder.cli --demo "What IELTS score do I need for medicine?"
+Q: What IELTS score do I need for medicine?
+Mode: demo
+
+Bachelor of Medicine and Bachelor of Surgery (MBBS) at Kolej Universiti Cahaya Timur
+  (Kuantan, Pahang): IELTS 6.0 with no band below 5.5, or MUET Band 4.5. [1]
+
+Sources:
+  [1] Bachelor of Medicine and Bachelor of Surgery (MBBS), Kolej Universiti Cahaya Timur
+  (English requirement)  (score 1.00)
+  [2] Master of Information Technology, Universiti Lestari Johor (English requirement)
+  (score 0.77)
+  [3] Bachelor of Medicine and Bachelor of Surgery (MBBS), Kolej Universiti Cahaya Timur
+  (Fees)  (score 0.76)
+  [4] Bachelor of Medicine and Bachelor of Surgery (MBBS), Kolej Universiti Cahaya Timur
+  (Duration and intakes)  (score 0.76)
+
+$ python -m finder.cli --demo "Compare the fees for computer science and data science"
+Q: Compare the fees for computer science and data science
+Mode: demo
+
+Bachelor of Computer Science (Hons) at Universiti Teknologi Seri Bayu (Shah Alam,
+  Selangor): Tuition for international students is about RM 22,000 per year. [1]
+
+Bachelor of Data Science (Hons) at Universiti Pelangi Utara (George Town, Penang):
+  Tuition for international students is about RM 26,500 per year. [2]
+
+Sources:
+  [1] Bachelor of Computer Science (Hons), Universiti Teknologi Seri Bayu (Fees)  (score
+  1.00)
+  [2] Bachelor of Data Science (Hons), Universiti Pelangi Utara (Fees)  (score 1.00)
+  [3] Foundation in Science, Universiti Teknologi Seri Bayu (Fees)  (score 0.77)
+  [4] Bachelor of Data Science (Hons), Universiti Pelangi Utara (Entry requirements)
+  (score 0.74)
+
+$ python -m finder.cli --demo "Can I study civil engineering in Johor?"
+Q: Can I study civil engineering in Johor?
+Mode: demo
+
+Bachelor of Civil Engineering (Hons) at Universiti Lestari Johor (Johor Bahru, Johor): A
+  four-year engineering degree covering structures, geotechnics, water resources,
+  transport and sustainable construction. [1]
+
+Sources:
+  [1] Bachelor of Civil Engineering (Hons), Universiti Lestari Johor (Overview)  (score
+  1.00)
+  [2] Bachelor of Civil Engineering (Hons), Universiti Lestari Johor (Entry
+  requirements)  (score 0.91)
+  [3] Bachelor of Civil Engineering (Hons), Universiti Lestari Johor (Careers)  (score
+  0.67)
+  [4] Bachelor of Civil Engineering (Hons), Universiti Lestari Johor (Fees)  (score
+  0.67)
+
+$ python -m finder.cli --demo "Do you have a pharmacy course in Sabah?"
+Q: Do you have a pharmacy course in Sabah?
+Mode: none
+
+I couldn't find that in the programme documents. Try naming a course, a city or a topic
+  such as fees or entry requirements.
+
