@@ -12,7 +12,7 @@ I use Claude Code as my coding helper along the way.
 |---|---|---|---|---|
 | 1 | [Somali-English Translator Helper](01-somali-english-ai-translator-helper) | A small web app that translates and explains Somali and English sentences using an LLM, with a glossary that keeps key words consistent. | Python, FastAPI, HTML/CSS/JS | ✅ Done |
 | 2 | [Malaysian University Course Finder (RAG demo)](02-malaysian-university-course-finder) | Ask questions about uni programmes in plain English and get answers with sources from a small set of documents. Shows retrieval-augmented generation. | Python, scikit-learn, Streamlit | ✅ Done |
-| 3 | Resume vs Job Description Matcher | Paste a CV and a job post to get a match score, missing skills and better bullet points. | TypeScript, Node.js | ⏳ Coming up |
+| 3 | [Resume vs Job Description Matcher](03-resume-job-matcher) | Paste a CV and a job post to get a match score, missing skills and better bullet points. | TypeScript, Node.js | ✅ Done |
 | 4 | Data Cleaning Assistant for CSV Files | Upload a messy CSV and get a report on missing values, duplicates and wrong types, plus a cleaned file. | Python, pandas, CLI | ⏳ Coming up |
 | 5 | Personal Expense Dashboard (Streamlit) | Upload bank-style CSV exports and see charts by category and month. Uses sample data only, never real bank details. | Python, Streamlit, Plotly | ⏳ Coming up |
 | 6 | Mini Sentiment Analyzer for Product Reviews | Train a small ML model on public reviews and show accuracy, a confusion matrix and a live demo. | Python, scikit-learn, Jupyter | ⏳ Coming up |
