@@ -1,0 +1,70 @@
+$ npm run cli -- --cv samples/cv-junior-developer.md --jd samples/jd-backend-intern.md --json
+{
+  "score": 40,
+  "verdict": "Stretch role",
+  "matchedRequired": [
+    "REST APIs",
+    "JavaScript",
+    "SQL",
+    "Git",
+    "English"
+  ],
+  "matchedPreferred": [
+    "Python"
+  ],
+  "missingRequired": [
+    "Node.js",
+    "TypeScript",
+    "Unit Testing",
+    "Agile",
+    "PostgreSQL",
+    "Teamwork"
+  ],
+  "missingPreferred": [
+    "Docker",
+    "AWS",
+    "CI/CD"
+  ],
+  "extraSkills": [
+    "HTML",
+    "CSS",
+    "MySQL",
+    "Flask",
+    "Linux",
+    "Malay",
+    "Arabic",
+    "scikit-learn"
+  ],
+  "keywordSimilarity": 0.18,
+  "experienceNote": null,
+  "jobTitle": "Junior Backend Developer (Internship)",
+  "summary": "40/100 for Junior Backend Developer (Internship). The CV covers 5 of 11 required skills. If you have used Node.js, TypeScript, Unit Testing, say so in a project bullet; if not, they are the first gaps to close.",
+  "bullets": [
+    {
+      "original": "Helped with moving the inventory spreadsheet to a MySQL database",
+      "suggestion": "Supported moving the inventory spreadsheet to a MySQL database [add a number: users, time saved or size]",
+      "why": "\"Helped\" hides your own part. Name the piece you did. No number. Add a result: users, time saved, size, or a grade."
+    },
+    {
+      "original": "Worked on the club website using HTML, CSS and JavaScript",
+      "suggestion": "Developed the club website using HTML, CSS and JavaScript [add a number: users, time saved or size]",
+      "why": "\"Worked on\" is vague. Start with a specific action verb. No number. Add a result: users, time saved, size, or a grade."
+    },
+    {
+      "original": "Building a Flask REST API for a campus lost-and-found app with user login",
+      "suggestion": "Built a Flask REST API for a campus lost-and-found app with user login [add a number: users, time saved or size]",
+      "why": "Starts with an -ing word. Past-tense verbs read as finished results. No number. Add a result: users, time saved, size, or a grade."
+    },
+    {
+      "original": "Was involved in a team project that predicts bus arrival times with scikit-learn",
+      "suggestion": "Contributed to a team project that predicts bus arrival times with scikit-learn [add a number: users, time saved or size]",
+      "why": "Vague opener: say what you did, not that you were there. No number. Add a result: users, time saved, size, or a grade."
+    },
+    {
+      "original": "Responsible for fixing laptop and network issues for staff in two offices",
+      "suggestion": "Fixed laptop and network issues for staff in two offices",
+      "why": "\"Responsible for\" describes a duty, not an achievement."
+    }
+  ],
+  "mode": "offline"
+}

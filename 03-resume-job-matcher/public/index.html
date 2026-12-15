@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume vs Job Description Matcher</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Resume vs Job Description Matcher</h1>
+      <p class="sub">Paste a CV and a job post. Get a match score, the missing skills and stronger bullet points.</p>
+    </div>
+    <span id="mode" class="badge">…</span>
+  </header>
+
+  <main>
+    <section class="inputs">
+      <label class="field">
+        <span>Your CV</span>
+        <textarea id="cv" placeholder="Paste your CV as plain text…" spellcheck="false"></textarea>
+      </label>
+      <label class="field">
+        <span>Job post</span>
+        <textarea id="jd" placeholder="Paste the job description…" spellcheck="false"></textarea>
+      </label>
+      <div class="actions">
+        <button id="sample" type="button" class="ghost">Load sample</button>
+        <button id="match" type="button">Match</button>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="result" class="result" hidden>
+      <div class="score-card">
+        <div id="ring" class="ring"><span id="score">0</span><small>/100</small></div>
+        <div>
+          <h2 id="verdict"></h2>
+          <p id="title" class="muted"></p>
+          <p id="summary"></p>
+          <p id="note" class="note" hidden></p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Matched skills</h3>
+          <div id="matched" class="chips"></div>
+        </div>
+        <div class="card">
+          <h3>Missing: required</h3>
+          <div id="missingReq" class="chips"></div>
+        </div>
+        <div class="card">
+          <h3>Missing: nice to have</h3>
+          <div id="missingPref" class="chips"></div>
+        </div>
+        <div class="card">
+          <h3>On your CV, not asked for</h3>
+          <div id="extra" class="chips"></div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Stronger bullet points</h3>
+      <ol id="bullets" class="bullets"></ol>
+    </section>
+  </main>
+
+  <footer>Day 3 of my 30-day project challenge · runs offline without an API key</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
