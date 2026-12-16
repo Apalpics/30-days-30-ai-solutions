@@ -1,0 +1,35 @@
+$ python -m csvclean data/messy_orders.csv -o demo/cleaned_orders.csv --report demo/report.md --json demo/report.json --offline
+Read 17 rows x 9 columns from messy_orders.csv
+
+Changes:
+  - Renamed 9 column(s) to snake_case: 'Order ID' -> order_id; 'Order Date' -> order_date; 'Customer ID' -> customer_id; 'City' -> city; 'Product' -> product; 'Qty' -> qty; 'Unit Price' -> unit_price; 'Status' -> status; 'Delivered On' -> delivered_on.
+  - Trimmed extra spaces in 3 cell(s).
+  - Turned 3 missing-value marker(s) into real blanks ('N/A' x1, '-' x1, 'null' x1).
+  - Removed 1 completely empty row(s).
+  - Converted 'order_id' to integers.
+  - Converted 'order_date' to dates (YYYY-MM-DD). 1 value(s) could not be read and were left blank: 'not sure'.
+  - Converted 'qty' to integers. 1 value(s) could not be read and were left blank: 'three'.
+  - Converted 'unit_price' to numbers.
+  - Converted 'delivered_on' to dates (YYYY-MM-DD).
+  - Unified spelling in 'city': 3 value(s) changed to a single form (Kuala Lumpur, Petaling Jaya).
+  - Unified spelling in 'status': 5 value(s) changed to a single form (Cancelled, Delivered).
+  - Removed 1 duplicate row(s).
+
+Worth checking:
+  ! 'customer_id' looks like an ID column but has 1 blank value(s).
+  ! 'qty' has 1 negative value(s) (-5) in a mostly positive column.
+  ! 'qty' has 1 unusual value(s) worth checking (10).
+  ! 'unit_price' has 1 unusual value(s) worth checking (1049).
+
+Summary (offline mode):
+The file had 17 rows and 9 columns; 15 rows are left after cleaning.
+I applied 12 cleaning steps, and 2 value(s) did not match their column's type and were left blank.
+Columns with 10% or more missing values: 'customer_id' (11.8%), 'delivered_on' (41.2%).
+Next steps:
+- Check: 'customer_id' looks like an ID column but has 1 blank value(s).
+- Check: 'qty' has 1 negative value(s) (-5) in a mostly positive column.
+- Check: 'qty' has 1 unusual value(s) worth checking (10).
+
+Cleaned file: demo/cleaned_orders.csv (15 rows)
+Report: demo/report.md
+JSON report: demo/report.json

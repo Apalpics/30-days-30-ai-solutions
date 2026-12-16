@@ -1,0 +1,18 @@
+Order ID, Order Date ,Customer ID,City,Product,Qty,Unit Price,Status,Delivered On
+1001,2026-11-02,C-104,Kuala Lumpur,USB-C Cable,2,RM 15.90,Delivered,05/11/2026
+1002,03/11/2026,C-118,kuala lumpur ,Wireless Mouse,1,"RM 1,049.00",delivered,2026-11-06
+1003,2026-11-03,C-104,Petaling Jaya,Laptop Stand,1,89.5,Shipped,
+1004,4 Nov 2026,C-131,PETALING JAYA,USB-C Cable,three,RM 15.90,Pending,N/A
+1005,2026-11-05,,Shah Alam,Notebook A5,10,4.20,Delivered,2026-11-08
+1006,2026/11/06,C-142,Shah Alam,Wireless Mouse,1,RM 49.00,cancelled,-
+1007,2026-11-06,C-118,Kuala Lumpur,Notebook A5,-5,4.20,Delivered,09-11-2026
+1008,not sure,C-150,Cyberjaya,Laptop Stand,1,89.50,Shipped,null
+1002,03/11/2026,C-118,kuala lumpur ,Wireless Mouse,1,"RM 1,049.00",delivered,2026-11-06
+1009,2026-11-08,C-151,  Cyberjaya,USB-C Cable,3,RM 15.90,DELIVERED,2026-11-10
+1010,2026-11-09,C-104,Kuala Lumpur,Desk Lamp,1,RM 65.00,Delivered,2026-11-12
+1011,2026-11-10,C-160,Putrajaya,Notebook A5,4,4.2,Pending,
+1012,2026-11-11,C-161,Putrajaya,Desk Lamp,2,RM 65.00,Shipped,
+1013,12/11/2026,C-131,Petaling Jaya,USB-C Cable,2,15.9,Delivered,2026-11-15
+1014,2026-11-13,C-170,Kuala Lumpur,Wireless Mouse,1,RM 49.00,Delivered,2026-11-16
+1015,2026-11-14,C-171,Shah Alam,Laptop Stand,1,RM 89.50,delivered,2026-11-18
+,,,,,,,,

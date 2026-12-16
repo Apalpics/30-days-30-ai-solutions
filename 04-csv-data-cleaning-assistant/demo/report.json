@@ -1,0 +1,182 @@
+{
+  "source": "messy_orders.csv",
+  "rows_before": 17,
+  "rows_after": 15,
+  "profile": {
+    "rows": 17,
+    "columns": 9,
+    "empty_rows": 1,
+    "duplicate_rows": 1,
+    "column_profiles": [
+      {
+        "name": "Order ID",
+        "clean_name": "order_id",
+        "type": "integer",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 15,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": " Order Date ",
+        "clean_name": "order_date",
+        "type": "date",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 15,
+        "invalid": 1,
+        "invalid_examples": [
+          "not sure"
+        ],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": "Customer ID",
+        "clean_name": "customer_id",
+        "type": "text",
+        "missing": 2,
+        "missing_pct": 11.8,
+        "unique": 10,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": "City",
+        "clean_name": "city",
+        "type": "text",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 7,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 3,
+        "case_variants": 2,
+        "case_examples": [
+          [
+            "Kuala Lumpur",
+            "kuala lumpur"
+          ],
+          [
+            "PETALING JAYA",
+            "Petaling Jaya"
+          ]
+        ]
+      },
+      {
+        "name": "Product",
+        "clean_name": "product",
+        "type": "text",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 5,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": "Qty",
+        "clean_name": "qty",
+        "type": "integer",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 7,
+        "invalid": 1,
+        "invalid_examples": [
+          "three"
+        ],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": "Unit Price",
+        "clean_name": "unit_price",
+        "type": "number",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 10,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      },
+      {
+        "name": "Status",
+        "clean_name": "status",
+        "type": "text",
+        "missing": 1,
+        "missing_pct": 5.9,
+        "unique": 6,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 1,
+        "case_examples": [
+          [
+            "DELIVERED",
+            "Delivered",
+            "delivered"
+          ]
+        ]
+      },
+      {
+        "name": "Delivered On",
+        "clean_name": "delivered_on",
+        "type": "date",
+        "missing": 7,
+        "missing_pct": 41.2,
+        "unique": 9,
+        "invalid": 0,
+        "invalid_examples": [],
+        "extra_spaces": 0,
+        "case_variants": 0,
+        "case_examples": []
+      }
+    ]
+  },
+  "types": {
+    "order_id": "integer",
+    "order_date": "date",
+    "customer_id": "text",
+    "city": "text",
+    "product": "text",
+    "qty": "integer",
+    "unit_price": "number",
+    "status": "text",
+    "delivered_on": "date"
+  },
+  "changes": [
+    "Renamed 9 column(s) to snake_case: 'Order ID' -> order_id; 'Order Date' -> order_date; 'Customer ID' -> customer_id; 'City' -> city; 'Product' -> product; 'Qty' -> qty; 'Unit Price' -> unit_price; 'Status' -> status; 'Delivered On' -> delivered_on.",
+    "Trimmed extra spaces in 3 cell(s).",
+    "Turned 3 missing-value marker(s) into real blanks ('N/A' x1, '-' x1, 'null' x1).",
+    "Removed 1 completely empty row(s).",
+    "Converted 'order_id' to integers.",
+    "Converted 'order_date' to dates (YYYY-MM-DD). 1 value(s) could not be read and were left blank: 'not sure'.",
+    "Converted 'qty' to integers. 1 value(s) could not be read and were left blank: 'three'.",
+    "Converted 'unit_price' to numbers.",
+    "Converted 'delivered_on' to dates (YYYY-MM-DD).",
+    "Unified spelling in 'city': 3 value(s) changed to a single form (Kuala Lumpur, Petaling Jaya).",
+    "Unified spelling in 'status': 5 value(s) changed to a single form (Cancelled, Delivered).",
+    "Removed 1 duplicate row(s)."
+  ],
+  "warnings": [
+    "'customer_id' looks like an ID column but has 1 blank value(s).",
+    "'qty' has 1 negative value(s) (-5) in a mostly positive column.",
+    "'qty' has 1 unusual value(s) worth checking (10).",
+    "'unit_price' has 1 unusual value(s) worth checking (1049)."
+  ],
+  "summary": "The file had 17 rows and 9 columns; 15 rows are left after cleaning.\nI applied 12 cleaning steps, and 2 value(s) did not match their column's type and were left blank.\nColumns with 10% or more missing values: 'customer_id' (11.8%), 'delivered_on' (41.2%).\nNext steps:\n- Check: 'customer_id' looks like an ID column but has 1 blank value(s).\n- Check: 'qty' has 1 negative value(s) (-5) in a mostly positive column.\n- Check: 'qty' has 1 unusual value(s) worth checking (10).",
+  "summary_mode": "offline"
+}
